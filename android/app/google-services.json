@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "92669194718",
+    "project_id": "bdolivos",
+    "storage_bucket": "bdolivos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92669194718:android:8992a8d428675075d6ed4f",
+        "android_client_info": {
+          "package_name": "com.example.bdolivos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRxIznv2pUJAjAzQ_lCMBfZGEfxf5yzI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
